@@ -13,7 +13,7 @@ MYOS00009_00_05
 
 Would be the fifth batch of the free base of MycetOS compound number 9.
 
-Different stereoisomers (or mixtures thereof) should have different MYOS codes (i.e. a difference in the first 5 numbers). Batches will always correspond to some internal lab notebook ID, and the correspondences should be captured in the [Master List](http://tinyurl.com/MycetomaMols).
+Different stereoisomers (or mixtures thereof) should have different MYOS codes (i.e. a difference in the first 5 numbers). Batches will always correspond to some internal lab notebook ID, and the correspondences should be captured in the [Master List](http://tinyurl.com/MycetomaMols), which will also preserve the origins of the synthetic contributions.
 
 For colloquial project discussion just the MYOS code can be used, leaving out the salt and batch codes.
 
