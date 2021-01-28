@@ -1,0 +1,1 @@
+Newsletters, and how to sign up for them, was discussed [here](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols/issues/42).
