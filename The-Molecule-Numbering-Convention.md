@@ -3,7 +3,7 @@ The numbering/naming of molecules in MycetOS was discussed [here](https://github
 1) First four characters are: MYOS
 2) Next five numbers are the main identifier: e.g. 00001
 3) Underscore
-4) Two numbers describing the salt code, with 00 referring to free base. The meaning of the salt codes has not yet been established. Suggested codes: "01" refers to the HCl salt (to be continued...)
+4) Two numbers describing the salt code, with 00 referring to free base. The meaning of the salt codes has been established. Suggested codes: "00" refers to free base, "01" refers to the HCl salt, "02" refers to Na salt, "03" refers to phosphate, "04" refers to HBr.
 5) Underscore
 6) Two numbers describing batch. For a molecule that is being discussed (so which has not yet been made) a batch code of 00 can be used.
 
