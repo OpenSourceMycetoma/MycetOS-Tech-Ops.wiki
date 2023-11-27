@@ -17,3 +17,4 @@ Different stereoisomers (or mixtures thereof) should have different MYOS codes (
 
 For colloquial project discussion just the MYOS code can be used, leaving out the salt and batch codes.
 
+Assign MyOS codes to compounds before shipping them, and ensure the code is clearly on the vial.
